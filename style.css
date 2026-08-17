@@ -1,0 +1,27 @@
+.Caixa{
+    border: 2px solid black;
+    display: inline-block;
+    box-sizing: border-box;
+    padding: 10px;
+    height: 50PX;
+    width: 100PX;
+    position: relative;
+    text-align: center;
+}
+
+.Projeto{
+    border: 2px solid black;
+    display: inline-block;
+    box-sizing: border-box;
+    height: 150PX;
+    width: 170PX;
+}
+
+.rodape{
+    border: 1px solid black;
+    padding: 15px 20px;
+}
+
+span{
+    border: 2px solid black;
+}
